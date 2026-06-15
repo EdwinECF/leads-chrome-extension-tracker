@@ -28,3 +28,9 @@ Writing cleaner and more organized JavaScript code
 Purpose
 
 This project was created as part of my web development learning journey through Scrimba to strengthen my JavaScript skills and gain experience building practical browser extensions.
+
+Author
+
+Created by Edwin Cazares as part of my software engineering and web development learning journey.
+
+GitHub: https://github.com/EdwinECF
